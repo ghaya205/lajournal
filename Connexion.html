@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #1e1e1e;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      .container {
+        padding: 30px 40px;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        max-width: 400px;
+        width: 100%;
+      }
+
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+
+      p {
+        color: #555;
+        text-align: center;
+      }
+
+      input[type="text"],
+      input[type="password"] {
+        width: 100%;
+        padding: 14px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background: #f9f9f9;
+        transition: 0.3s;
+      }
+
+      input[type="text"]:focus,
+      input[type="password"]:focus {
+        background-color: #eef;
+        border-color: #aa0404;
+        outline: none;
+      }
+
+      hr {
+        border: 1px solid #eee;
+        margin: 20px 0;
+      }
+
+      .loginbtn {
+        background-color: #aa0404;
+        color: white;
+        padding: 14px;
+        margin: 10px 0;
+        border: none;
+        cursor: pointer;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: 0.3s;
+      }
+
+      .loginbtn:hover {
+        background-color: #9f0303;
+      }
+
+      a {
+        color: #aa0404;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .signup {
+        background-color: #f1f1f1;
+        text-align: center;
+        padding: 15px;
+        border-radius: 0 0 12px 12px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <div class="container">
+        <h1>Connexion</h1>
+        <p>Veuillez entrer vos identifiants pour vous connecter.</p>
+        <hr />
+
+        <label for="email"><b>Email</b></label>
+        <input
+          type="text"
+          placeholder="Entrez votre Email"
+          name="email"
+          id="email"
+          required
+        />
+
+        <label for="psw"><b>Mot de passe</b></label>
+        <input
+          type="password"
+          placeholder="Entrez votre mot de passe"
+          name="psw"
+          id="psw"
+          required
+        />
+
+        <button type="submit" class="loginbtn">Se connecter</button>
+      </div>
+
+      <div class="container signup">
+        <p>
+          Vous n'avez pas de compte ? <a href="Inscription.html">S'inscrire</a>.
+        </p>
+      </div>
+    </form>
+  </body>
+</html>
